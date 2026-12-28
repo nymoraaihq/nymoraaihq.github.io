@@ -273,10 +273,14 @@ body.lb-body { background: #05070F; min-height: 100vh; overflow-x: hidden; }
   background: linear-gradient(180deg, rgba(4,7,14,0.62) 0%, rgba(4,7,14,0.12) 18%, rgba(4,7,14,0.06) 52%, rgba(4,7,14,0.45) 100%);
 }
 .lb-wrap { position: relative; z-index: 1; max-width: 430px; margin: 0 auto; padding: 34px 18px 26px; }
-.lb-head { text-align: center; margin: 0 0 22px; }
+.lb-head { position: relative; text-align: center; margin: 0 0 22px; }
+.lb-head::before {
+  content: ""; position: absolute; inset: -22px -14px -12px; z-index: -1; border-radius: 28px;
+  background: radial-gradient(74% 78% at 50% 42%, rgba(4,7,14,0.46) 0%, rgba(4,7,14,0.26) 55%, rgba(4,7,14,0) 84%);
+}
 .lb-mark { width: 112px; height: 122px; display: block; margin: 0 auto 14px; }
 .lb-head h1 { margin: 0 0 3px; font-size: 35px; font-weight: 800; letter-spacing: -0.015em; color: #F4F8FF; text-shadow: 0 2px 22px rgba(90,180,255,0.45); }
-.lb-handle { margin: 0 0 13px; font-size: 15px; color: #A9BBD6; }
+.lb-handle { margin: 0 0 13px; font-size: 15px; color: #C4D5EA; text-shadow: 0 1px 3px rgba(3,8,18,0.9), 0 0 14px rgba(3,8,18,0.75); }
 .lb-badge {
   direction: ltr; display: inline-flex; align-items: center; gap: 7px;
   margin: 0 0 18px; padding: 6px 16px; border-radius: 999px;
@@ -285,8 +289,8 @@ body.lb-body { background: #05070F; min-height: 100vh; overflow-x: hidden; }
   box-shadow: 0 0 20px rgba(77,232,194,0.3), inset 0 1px 0 rgba(255,255,255,0.3);
 }
 .lb-badge .star { color: #4DE8C2; font-size: 11px; line-height: 1; }
-.lb-bio { margin: 0 0 6px; font-size: 15px; line-height: 1.6; color: #E2EDFA; }
-.lb-bio-en { margin: 0; font-size: 13px; color: #9DB2CE; }
+.lb-bio { margin: 0 0 6px; font-size: 15px; line-height: 1.6; color: #F2F8FF; text-shadow: 0 1px 2px rgba(3,8,18,0.95), 0 0 4px rgba(3,8,18,0.9), 0 0 18px rgba(3,8,18,0.85); }
+.lb-bio-en { margin: 0; font-size: 13px; color: #CBDCEE; text-shadow: 0 1px 2px rgba(3,8,18,0.95), 0 0 4px rgba(3,8,18,0.9), 0 0 16px rgba(3,8,18,0.85); }
 .lb-links ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .cap-li { margin: 0; }
 .cap {
@@ -346,7 +350,7 @@ a.cap:focus-visible { outline: 2px solid #4DE8C2; outline-offset: 3px; }
   transition: box-shadow .2s ease, border-color .2s ease;
 }
 .feat-btn:hover { border-color: rgba(77,232,194,0.6); box-shadow: 0 0 22px rgba(77,232,194,0.35), inset 0 1px 0 rgba(255,255,255,0.5); }
-.lb-foot { margin: 20px 0 0; text-align: center; font-size: 11.5px; letter-spacing: 0.04em; color: rgba(214,232,255,0.45); }
+.lb-foot { margin: 20px 0 0; text-align: center; font-size: 11.5px; letter-spacing: 0.04em; color: rgba(222,238,255,0.6); text-shadow: 0 1px 3px rgba(3,8,18,0.85); }
 @media (prefers-reduced-motion: reduce) {
   .rb, .dot { animation: none; }
 }
